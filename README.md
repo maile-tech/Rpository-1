@@ -1,6 +1,6 @@
 # CTF-Writeups
 ## About 
-This respiratory contains my cybersecurity Capture The Flag (CFT). 
+This repository contains my cybersecurity Capture The Flag (CFT). 
 
 The purpose of this respiratory is to document my learning process and demonstrate practical cybersecurity skills.
 
